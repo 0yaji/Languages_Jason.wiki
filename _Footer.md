@@ -1,0 +1,1 @@
+adding an image seems to require web hosting... I may be forced to describe  things via text
