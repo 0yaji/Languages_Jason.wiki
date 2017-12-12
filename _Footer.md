@@ -1,1 +1,1 @@
-adding an image seems to require web hosting... I may be forced to describe  things via text
+Adding an image requires web hosting. Instead I am including a "sample_jpg" folder in my data file
